@@ -1,0 +1,55 @@
+{
+  "google": {
+    "name": "Canino House Panamá",
+    "category": "Peluquero de mascotas",
+    "address": "",
+    "phone": "6470-5229",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 8 a.m. a 8 p.m., Copiar el horario de atención"
+    },
+    "rating": "5.0",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Yariela Samaniegovaldes\n2 opiniones",
+        "stars": "5",
+        "text": "Tiene todo lo que necesito confiable, un lugar lleno de amor y Un nivel profesional que no tiene precio. Gracias por todos los detalles y sobre todo por poner el alma en nuestras mascotas!!!"
+      },
+      {
+        "name": "Yariela Samaniegovaldes\n2 opiniones",
+        "stars": "5",
+        "text": "Tiene todo lo que necesito confiable, un lugar lleno de amor y Un nivel profesional que no tiene precio. Gracias por todos los detalles y sobre todo por poner el alma en nuestras mascotas!!!"
+      },
+      {
+        "name": "Yiniva Diaz\n2 opiniones · 1 foto",
+        "stars": "5",
+        "text": "Excelente trabajo, se nota la dedicación, cuidado y amor por nuestras mascotas. Gracias"
+      },
+      {
+        "name": "Yiniva Diaz\n2 opiniones · 1 foto",
+        "stars": "5",
+        "text": "Excelente trabajo, se nota la dedicación, cuidado y amor por nuestras mascotas. Gracias"
+      },
+      {
+        "name": "Anabella Bustillos\nLocal Guide · 19 opiniones · 31 fotos",
+        "stars": "5",
+        "text": "Camino house tiene años atendiendo an mis perritos, todo siempre excelente  y con muy buena atención."
+      },
+      {
+        "name": "Anabella Bustillos\nLocal Guide · 19 opiniones · 31 fotos",
+        "stars": "5",
+        "text": "Camino house tiene años atendiendo an mis perritos, todo siempre excelente  y con muy buena atención."
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T14:02:23.062385"
+}
